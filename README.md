@@ -133,7 +133,7 @@ npx sv create frontend
 
 ```shell
 HINT: Run "sv --help" to get the full list of commands, add-ons, and examples to one-shot and skip interactive prompts.
-┌  Welcome to SvelteKit CLI! (v1.0.1)
+┌  Welcome to SvelteKit CLI! (v1.7.1)
 │
 ◇  Which template would you like?
 │  ● SvelteKit minimal (barebones scaffolding for your new app)
@@ -153,6 +153,7 @@ HINT: Run "sv --help" to get the full list of commands, add-ons, and examples to
 │  ◻ playwright
 │  ◼ tailwindcss (css framework - https://tailwindcss.com)
 │  ◻ enhanced-img
+│  ◻ devtools (Vite and Svelte development tools - https://github.com/sveltejs/vite-devtools-svelte)
 │  ◼ sveltekit-adapter (deployment - https://svelte.dev/docs/kit/adapters)
 │  ◻ drizzle
 │  ◻ better-auth
@@ -169,6 +170,7 @@ HINT: Run "sv --help" to get the full list of commands, add-ons, and examples to
 ◇  sveltekit-adapter: Which SvelteKit adapter would you like use?
 │  ○ auto
 │  ○ node
+│  ○ bun
 │  ● static (@sveltejs/adapter-static)
 │  ○ vercel
 │  ○ cloudflare
@@ -186,11 +188,11 @@ HINT: Run "sv --help" to get the full list of commands, add-ons, and examples to
 ◆  Successfully setup add-ons: prettier, eslint, tailwindcss, sveltekit-adapter
 │
 │  To skip prompts next time, run:
-●  npx sv@1.0.1 create --template minimal --types ts --add prettier eslint tailwindcss="plugins:none" sveltekit-adapter="adapter:static" --install npm frontend
+●  npx sv@1.7.1 create --template minimal --types ts --add prettier eslint tailwindcss="plugins:none" sveltekit-adapter="adapter:static" --install npm frontend
 │
 ◆  Successfully installed dependencies with npm
 │
-◇  Successfully formatted modified files
+◇  Successfully formatted files
 │
 ◇  What's next? ───────────────────────────────╮
 │                                              │
@@ -217,7 +219,7 @@ npx shadcn-svelte@latest init
 ```
 
 ```
-┌   shadcn-svelte  v1.7.0 
+┌   shadcn-svelte  v1.8.2 
 │
 ◇  You didn't provide a preset for the design system, how would you like to continue?
 │  ● Choose from a list of pre-configured presets
@@ -256,7 +258,7 @@ npx shadcn-svelte@latest init
 │
 ◇  Alias paths validated
 │
-◇  utils installed at src/lib/utils
+◇  utils installed at src/lib/utils.ts
 │
 ◇  font-inter installed at font-inter
 │

@@ -20,7 +20,7 @@ lazy val root = (project in file("."))
 
 Compile / doc / sources := Seq.empty
 
-val mockitoVersion = "5.24.0"
+val mockitoVersion = "5.25.0"
 lazy val domain = project
   .settings(
     libraryDependencies += "org.mockito" % "mockito-core" % mockitoVersion % Test,
@@ -39,7 +39,7 @@ libraryDependencies += "org.playframework" %% "play-slick" % "6.2.0"
 libraryDependencies += "org.playframework" %% "play-slick-evolutions" % "6.2.0"
 libraryDependencies += "com.typesafe.slick" %% "slick" % "3.6.1"
 
-libraryDependencies += "org.postgresql" % "postgresql" % "42.7.14" % Runtime
+libraryDependencies += "org.postgresql" % "postgresql" % "42.7.15" % Runtime
 
 libraryDependencies += "com.h2database" % "h2" % "2.5.252" % Test
 libraryDependencies += "org.scalatest" %% "scalatest-flatspec" % "3.2.20" % Test
