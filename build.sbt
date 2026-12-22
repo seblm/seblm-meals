@@ -41,7 +41,7 @@ libraryDependencies += "com.typesafe.slick" %% "slick" % "3.6.1"
 
 libraryDependencies += "org.postgresql" % "postgresql" % "42.7.15" % Runtime
 
-libraryDependencies += "com.h2database" % "h2" % "2.5.252" % Test
+libraryDependencies += "com.h2database" % "h2" % "2.6.260" % Test
 libraryDependencies += "org.scalatest" %% "scalatest-flatspec" % "3.2.20" % Test
 libraryDependencies += "org.scalatest" %% "scalatest-shouldmatchers" % "3.2.20" % Test
 libraryDependencies += "org.scalatestplus.play" %% "scalatestplus-play" % "7.0.2" % Test
